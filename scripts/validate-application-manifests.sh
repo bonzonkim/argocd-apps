@@ -129,9 +129,9 @@ manifest_matrix="$(
     './argocd/argocd-image-updater/application.yaml|helm|argocd-image-updater|https://argoproj.github.io/argo-helm|argocd-image-updater|0.14.0|argocd-image-updater|argocd|$values/argocd/argocd-image-updater/values.yaml|' \
     './cert-manager/cert-manager/application.yaml|helm|cert-manager|https://charts.jetstack.io|cert-manager|1.19.2|cert-manager|cert-manager||' \
     './infisical-operator-system/infisical-secrets-operator/application.yaml|helm|infisical-secrets-operator|https://dl.cloudsmith.io/public/infisical/helm-charts/helm/charts|secrets-operator|0.6.2|infisical-secrets-operator|infisical-operator-system||' \
-    './istio-system/istio-cni/application.yaml|helm|istio-cni|https://istio-release.storage.googleapis.com/charts|cni|1.30.3|istio-cni|istio-system|$values/istio-system/istio-cni/values.yaml|' \
-    './istio-system/istiod/application.yaml|helm|istiod|https://istio-release.storage.googleapis.com/charts|istiod|1.30.3|istiod|istio-system||' \
-    './istio-system/ztunnel/application.yaml|helm|ztunnel|https://istio-release.storage.googleapis.com/charts|ztunnel|1.30.3|ztunnel|istio-system||' \
+    './istio-system/istio-cni/application.yaml|helm|istio-cni|https://blob.istio.io/istio-release/charts|cni|1.30.3|istio-cni|istio-system|$values/istio-system/istio-cni/values.yaml|' \
+    './istio-system/istiod/application.yaml|helm|istiod|https://blob.istio.io/istio-release/charts|istiod|1.30.3|istiod|istio-system||' \
+    './istio-system/ztunnel/application.yaml|helm|ztunnel|https://blob.istio.io/istio-release/charts|ztunnel|1.30.3|ztunnel|istio-system||' \
     './monitoring/grafana/application.yaml|helm|grafana|https://grafana.github.io/helm-charts|grafana|10.1.2|grafana|monitoring|$values/monitoring/grafana/values.yaml|' \
     './monitoring/vector/application.yaml|helm|vector|https://helm.vector.dev|vector|0.46.0|vector|monitoring|$values/monitoring/vector/values.yaml|' \
     './node-local-dns/node-local-dns/application.yaml|helm|node-local-dns|https://raw.githubusercontent.com/deliveryhero/helm-charts/refs/heads/master/|node-local-dns|2.7.0|node-local-dns|kube-system|$values/node-local-dns/node-local-dns/values.yaml|' \
